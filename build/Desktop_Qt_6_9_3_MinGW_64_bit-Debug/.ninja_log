@@ -1,0 +1,57 @@
+# ninja log v6
+15	2563	7851376151470781	QLNS_autogen/timestamp	9f3e8c41ef8ee082
+15	2563	7851376151470781	QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+15	2563	7851376151470781	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/timestamp	9f3e8c41ef8ee082
+15	2563	7851376151470781	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+2596	13592	7851376152931149	CMakeFiles/QLNS.dir/main.cpp.obj	3ef05d2099a07206
+2573	13907	7851376152703056	CMakeFiles/QLNS.dir/QLNS_autogen/mocs_compilation.cpp.obj	affc6584065ee686
+2617	15045	7851376153151744	CMakeFiles/QLNS.dir/NhanSuData.cpp.obj	19c812d812160798
+2601	15055	7851376152981158	CMakeFiles/QLNS.dir/GD_QLPhongBan.cpp.obj	b966fa5ac0086c5c
+2585	15253	7851376152829455	CMakeFiles/QLNS.dir/GD_DangNhap.cpp.obj	5a485ca1368ca6c6
+2607	15421	7851376153051468	CMakeFiles/QLNS.dir/GD_QLDuAn.cpp.obj	cfcee765b27115a
+2590	15913	7851376152880915	CMakeFiles/QLNS.dir/GD_Them.cpp.obj	979548ba80e0380d
+2612	15961	7851376153106607	CMakeFiles/QLNS.dir/GD_NVChung.cpp.obj	38579e34a124c216
+2578	16679	7851376152759166	CMakeFiles/QLNS.dir/GD_Qly.cpp.obj	60865740a6e63c80
+16680	18541	7851376293786124	QLNS.exe	2a25ee6b82525b7d
+144	453	7851384798572159	QLNS_autogen/timestamp	9f3e8c41ef8ee082
+144	453	7851384798572159	QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+144	453	7851384798572159	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/timestamp	9f3e8c41ef8ee082
+144	453	7851384798572159	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+469	8304	7851384801817475	CMakeFiles/QLNS.dir/GD_QLPhongBan.cpp.obj	b966fa5ac0086c5c
+474	8520	7851384801876315	CMakeFiles/QLNS.dir/GD_QLDuAn.cpp.obj	cfcee765b27115a
+479	8921	7851384801926472	CMakeFiles/QLNS.dir/GD_NVChung.cpp.obj	38579e34a124c216
+463	8942	7851384801753699	CMakeFiles/QLNS.dir/GD_Them.cpp.obj	979548ba80e0380d
+455	9215	7851384801678609	CMakeFiles/QLNS.dir/GD_Qly.cpp.obj	60865740a6e63c80
+82	454	7851384978432185	QLNS_autogen/timestamp	9f3e8c41ef8ee082
+82	454	7851384978432185	QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+82	454	7851384978432185	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/timestamp	9f3e8c41ef8ee082
+82	454	7851384978432185	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+463	8085	7851384982238730	CMakeFiles/QLNS.dir/GD_DangNhap.cpp.obj	5a485ca1368ca6c6
+476	8723	7851384982387842	CMakeFiles/QLNS.dir/GD_QLPhongBan.cpp.obj	b966fa5ac0086c5c
+491	8874	7851384982518465	CMakeFiles/QLNS.dir/GD_NVChung.cpp.obj	38579e34a124c216
+485	8902	7851384982458252	CMakeFiles/QLNS.dir/GD_QLDuAn.cpp.obj	cfcee765b27115a
+471	9527	7851384982318822	CMakeFiles/QLNS.dir/GD_Them.cpp.obj	979548ba80e0380d
+455	9699	7851384982169073	CMakeFiles/QLNS.dir/GD_Qly.cpp.obj	60865740a6e63c80
+9700	11851	7851385074610054	QLNS.exe	2a25ee6b82525b7d
+11	353	7851493043960106	QLNS_autogen/timestamp	9f3e8c41ef8ee082
+11	353	7851493043960106	QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+11	353	7851493043960106	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/timestamp	9f3e8c41ef8ee082
+11	353	7851493043960106	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+362	7935	7851493047470098	CMakeFiles/QLNS.dir/GD_DangNhap.cpp.obj	5a485ca1368ca6c6
+373	7997	7851493047585780	CMakeFiles/QLNS.dir/GD_QLPhongBan.cpp.obj	b966fa5ac0086c5c
+378	8097	7851493047635771	CMakeFiles/QLNS.dir/GD_QLDuAn.cpp.obj	cfcee765b27115a
+384	8400	7851493047685781	CMakeFiles/QLNS.dir/GD_NVChung.cpp.obj	38579e34a124c216
+368	8511	7851493047525771	CMakeFiles/QLNS.dir/GD_Them.cpp.obj	979548ba80e0380d
+356	8707	7851493047412089	CMakeFiles/QLNS.dir/GD_Qly.cpp.obj	60865740a6e63c80
+8707	10794	7851493130925110	QLNS.exe	2a25ee6b82525b7d
+85	434	7851511937483469	QLNS_autogen/timestamp	9f3e8c41ef8ee082
+85	434	7851511937483469	QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+85	434	7851511937483469	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/timestamp	9f3e8c41ef8ee082
+85	434	7851511937483469	C:/Users/sangn/Downloads/Qt Project/QLNS_GD/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QLNS_autogen/mocs_compilation.cpp	9f3e8c41ef8ee082
+441	7929	7851511941175954	CMakeFiles/QLNS.dir/GD_DangNhap.cpp.obj	5a485ca1368ca6c6
+454	8183	7851511941254299	CMakeFiles/QLNS.dir/GD_QLPhongBan.cpp.obj	b966fa5ac0086c5c
+460	8430	7851511941254299	CMakeFiles/QLNS.dir/GD_QLDuAn.cpp.obj	cfcee765b27115a
+446	8765	7851511941229787	CMakeFiles/QLNS.dir/GD_Them.cpp.obj	979548ba80e0380d
+465	8772	7851511941411008	CMakeFiles/QLNS.dir/GD_NVChung.cpp.obj	38579e34a124c216
+436	8940	7851511941134648	CMakeFiles/QLNS.dir/GD_Qly.cpp.obj	60865740a6e63c80
+8940	10649	7851512026162351	QLNS.exe	2a25ee6b82525b7d

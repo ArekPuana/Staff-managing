@@ -1,0 +1,100 @@
+Ten nguoi dung: nv001
+Mat khau: 12345
+Email: hdd@gmail.com
+Loai nhan su: QuanLy
+---------------------------------
+Ten nguoi dung: nv002
+Mat khau: 12345
+Email: sedf23@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv003
+Mat khau: 12345
+Email: hgb@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv004
+Mat khau: 12345
+Email: lmt@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv005
+Mat khau: 12345
+Email: db@gmail.com
+Loai nhan su: QuanLy
+---------------------------------
+Ten nguoi dung: nv006
+Mat khau: 12345
+Email: nhk@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv007
+Mat khau: 12345
+Email: nlqa@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv008
+Mat khau: 12345
+Email: lnt@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv009
+Mat khau: 12345
+Email: hqc@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv010
+Mat khau: 12345
+Email: ddn@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv011
+Mat khau: 12345
+Email: lnnh@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv012
+Mat khau: 12345
+Email: nps@gmail.com
+Loai nhan su: QuanLy
+---------------------------------
+Ten nguoi dung: nv013
+Mat khau: 12345
+Email: dqq@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv014
+Mat khau: 12345
+Email: tta@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv015
+Mat khau: 12345
+Email: tmt@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv016
+Mat khau: 12345
+Email: ntd@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------
+Ten nguoi dung: nv017
+Mat khau: 12345
+Email: cvdg@gmail.com
+Loai nhan su: QuanLy
+---------------------------------
+Ten nguoi dung: nv018
+Mat khau: 12345
+Email: ttmh@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv019
+Mat khau: 12345
+Email: nvtp@gmail.com
+Loai nhan su: NhanVienThuViec
+---------------------------------
+Ten nguoi dung: nv020
+Mat khau: 12345
+Email: ntt@gmail.com
+Loai nhan su: NhanVienChinhThuc
+---------------------------------

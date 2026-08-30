@@ -1,0 +1,411 @@
+LoaiNhanSu: Quan ly
+MaNV: nv001
+HoTen: Huỳnh Đức Đạt
+CCCD: 428193750124
+NgaySinh: 15/10/2006
+GioiTinh: Nam
+SDT: 2819375012
+Email: hdd@gmail.com
+DiaChi: vaxu
+SoTaiKhoan: 846
+NganHang: acfac
+NgayVaoCongTy: 08/08/1993
+ViTri: Quản lý
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 100000000
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+ThanNhan: Trần Tuấn Anh;Vợ;8193750124
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv002
+HoTen: Trần Minh Huấn
+CCCD: 903517624882
+NgaySinh: 15/01/2006
+GioiTinh: Nam
+SDT: 12341234
+Email: sedf23@gmail.com
+DiaChi: qưefwg
+SoTaiKhoan: 1235
+NganHang: ưdfshbg
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Quản lý chất lượng (QLCL)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 9.45234e+06
+HeSoLuong: 4.32
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv003
+HoTen: Huỳnh Gia Bảo
+CCCD: 2345634567
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 2098437645
+Email: hgb@gmail.com
+DiaChi: frdegh
+SoTaiKhoan: 12345235
+NganHang: dgfhb
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Marketing (MKT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 2.45235e+06
+HeSoLuong: 2.12
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+ThanNhan: a;Vợ;2341241324
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv004
+HoTen: Lê Minh Trung
+CCCD: 561293847001
+NgaySinh: 12/09/2006
+GioiTinh: Nam
+SDT: 1234121345
+Email: lmt@gmail.com
+DiaChi: rjty
+SoTaiKhoan: 32456
+NganHang: uyhjnyt
+NgayVaoCongTy: 14/09/2023
+ViTri: Nhân viên thực tập
+PhongBan: Cải tiến (CT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 1e+07
+
+LoaiNhanSu: Quan ly
+MaNV: nv005
+HoTen: Đinh An Bang
+CCCD: 784129365702
+NgaySinh: 28/06/2006
+GioiTinh: Nam
+SDT: 8412936570
+Email: db@gmail.com
+DiaChi: regrt
+SoTaiKhoan: 23413
+NganHang: kyitu
+NgayVaoCongTy: 07/12/2011
+ViTri: Quản lý
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 10000000
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv006
+HoTen: Nguyễn Huy Khang
+CCCD: 319857420663
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 1985742066
+Email: nhk@gmail.com
+DiaChi: 345342
+SoTaiKhoan: 435y453
+NganHang: t345
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên thực tập
+PhongBan: Kế toán (KeT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv007
+HoTen: Nguyễn Lê Quốc Anh
+CCCD: 648210973544
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 45673456
+Email: nlqa@gmail.com
+DiaChi: ewfwert
+SoTaiKhoan: 234t
+NganHang: 2345gt
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 2.31412e+06
+HeSoLuong: 3.12
+PhuCapChucVu: 0
+PhuCapAnTrua: 12312
+PhuCapXangXe: 132423
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv008
+HoTen: Lê Nhựt Trường
+CCCD: 592017463821
+NgaySinh: 01/01/2000
+GioiTinh: Nam
+SDT: 9201746382
+Email: lnt@gmail.com
+DiaChi: 2314125gr
+SoTaiKhoan: f3245
+NganHang: 345
+NgayVaoCongTy: 01/01/2000
+ViTri: Nhân viên thực tập
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv009
+HoTen: Huỳnh Quang Cường
+CCCD: 704218956330
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 0421895633
+Email: hqc@gmail.com
+DiaChi: 423T
+SoTaiKhoan: TF23
+NganHang: b3456y
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Quản lý chất lượng (QLCL)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 5.23452e+06
+HeSoLuong: 2.23
+PhuCapChucVu: 0
+PhuCapAnTrua: 3.42523e+06
+PhuCapXangXe: 12340
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv010
+HoTen: Dương Đức Nhân
+CCCD: 830175429661
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 3017542966
+Email: ddn@gmail.com
+DiaChi: 2f34f
+SoTaiKhoan: 2g34
+NganHang: g243
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên thực tập
+PhongBan: Marketing (MKT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv011
+HoTen: Lê Nguyễn Ngọc Hà
+CCCD: 217349805622
+NgaySinh: 14/09/2000
+GioiTinh: Nu
+SDT: 1734980562
+Email: lnnh@gmail.com
+DiaChi: 23v4f
+SoTaiKhoan: bg345
+NganHang: 23414
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Kế toán (KeT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 4.52346e+06
+HeSoLuong: 3.12
+PhuCapChucVu: 0
+PhuCapAnTrua: 1234
+PhuCapXangXe: 1.32412e+07
+
+LoaiNhanSu: Quan ly
+MaNV: nv012
+HoTen: Nguyễn Phúc Sang
+CCCD: 953710284519
+NgaySinh: 01/01/2000
+GioiTinh: Nam
+SDT: 5371028451
+Email: nps@gmail.com
+DiaChi: 234
+SoTaiKhoan: bg345
+NganHang: 234vg5
+NgayVaoCongTy: 01/01/2000
+ViTri: Quản lý
+PhongBan: Quản lý chất lượng (QLCL)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 12000000
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv013
+HoTen: Đặng Quốc Quy
+CCCD: 406291875300
+NgaySinh: 17/09/2000
+GioiTinh: Nam
+SDT: 0629187530
+Email: dqq@gmail.com
+DiaChi: 326
+SoTaiKhoan: h64577
+NganHang: f231
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên thực tập
+PhongBan: Nhân sự (NS)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv014
+HoTen: Trần Tuấn Anh
+CCCD: 721983456104
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 219834561
+Email: tta@gmail.com
+DiaChi: 2345v4325ft
+SoTaiKhoan: 134d
+NganHang: g34v3h
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Quản lý chất lượng (QLCL)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 3.46342e+07
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv015
+HoTen: Trần Minh Tú
+CCCD: 890234715662
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 0234715662
+Email: tmt@gmail.com
+DiaChi: 6457
+SoTaiKhoan: h3n456
+NganHang: 34h5
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên thực tập
+PhongBan: Kinh doanh (KD)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv016
+HoTen: Nguyễn Tiến Dũng
+CCCD: 3298457023
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 329845702323
+Email: ntd@gmail.com
+DiaChi: 234tv4
+SoTaiKhoan: 345h65
+NganHang: 34213
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 5.23451e+06
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Quan ly
+MaNV: nv017
+HoTen: Cao Võ Đình Giang
+CCCD: 540872193044
+NgaySinh: 01/01/2000
+GioiTinh: Nam
+SDT: 0872193044
+Email: cvdg@gmail.com
+DiaChi: n5648
+SoTaiKhoan: mj456
+NganHang: b3456
+NgayVaoCongTy: 14/09/2000
+ViTri: Quản lý
+PhongBan: Cải tiến (CT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 10200000
+HeSoLuong: 1
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv018
+HoTen: Thái Trần Minh Hưng
+CCCD: 675019284572
+NgaySinh: 14/09/2000
+GioiTinh: Nam
+SDT: 7501928457
+Email: ttmh@gmail.com
+DiaChi: bg345w6
+SoTaiKhoan: n3456
+NganHang: 3b456
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên thực tập
+PhongBan: Nhân sự (NS)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien thu viec
+MaNV: nv019
+HoTen: Nguyễn Vũ Tấn Phúc
+CCCD: 801234976510
+NgaySinh: 21/11/2006
+GioiTinh: Nam
+SDT: 0123497651
+Email: nvtp@gmail.com
+DiaChi: 34b56n7
+SoTaiKhoan: b2345
+NganHang: 2345gv423
+NgayVaoCongTy: 14/09/2012
+ViTri: Nhân viên thực tập
+PhongBan: Kỹ Thuật (KT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+PhuCapThucTap: 0
+
+LoaiNhanSu: Nhan vien chinh thuc
+MaNV: nv020
+HoTen: Ngô Thanh Tiến
+CCCD: 298176540932
+NgaySinh: 06/09/2006
+GioiTinh: Nam
+SDT: 9817654093
+Email: ntt@gmail.com
+DiaChi: v34w65
+SoTaiKhoan: 342g5
+NganHang: 76m58
+NgayVaoCongTy: 14/09/2000
+ViTri: Nhân viên
+PhongBan: Kế toán (KeT)
+TrinhDo: Kỹ sư
+ChuyenNganh: Công nghệ thông tin
+LuongCoBan: 1.23452e+07
+HeSoLuong: 2.12
+PhuCapChucVu: 0
+PhuCapAnTrua: 0
+PhuCapXangXe: 0
+ThanNhan: e;Vợ;45674567
+

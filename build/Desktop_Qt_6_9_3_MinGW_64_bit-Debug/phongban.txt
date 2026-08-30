@@ -1,0 +1,7 @@
+KT,Kỹ Thuật
+QLCL,Quản lý chất lượng
+MKT,Marketing
+CT,Cải tiến
+KeT,Kế toán
+NS,Nhân sự
+KD,Kinh doanh
